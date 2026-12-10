@@ -11,3 +11,4 @@ current list of every command.
 | [8 to 14 Nov 2026](weeks/2026-11-08.md) | Buy orders (`/orders`), DDoS protection on the server address, voice chat through it, original accounts only; bounties since Monday |
 | [15 to 21 Nov 2026](weeks/2026-11-15.md) | Bounties (`/bounty`), friends, parties and clans, crates and cosmetics (`/crates`, `/cosmetics`) |
 | [22 to 28 Nov 2026](weeks/2026-11-22.md) | Nothing new went live; decisions still needed |
+| [29 Nov to 5 Dec 2026](weeks/2026-11-29.md) | Nothing new went live; decisions still needed |
