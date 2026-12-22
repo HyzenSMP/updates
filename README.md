@@ -13,3 +13,4 @@ current list of every command.
 | [22 to 28 Nov 2026](weeks/2026-11-22.md) | Nothing new went live; decisions still needed |
 | [29 Nov to 5 Dec 2026](weeks/2026-11-29.md) | Nothing new went live; decisions still needed |
 | [6 to 12 Dec 2026](weeks/2026-12-06.md) | Nothing new went live; decisions still needed |
+| [13 to 19 Dec 2026](weeks/2026-12-13.md) | Nothing new went live; decisions still needed |
